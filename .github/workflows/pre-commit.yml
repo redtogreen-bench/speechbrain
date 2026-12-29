@@ -1,7 +1,6 @@
 name: SpeechBrain pre-commit
 
-on: push # yamllint disable-line rule:truthy
-
+on: push
 jobs:
   pre-commit:
     if: github.event.pull_request.draft == false
